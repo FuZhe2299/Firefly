@@ -90,16 +90,28 @@ export const siteConfig: SiteConfig = {
 	// 如果启用了OpenGraph图片功能，数组中需要包含png格式的favicon图标
 	favicon: [
 		{
-			// 图标文件路径（192px，高分辨率与 iOS 主屏图标）
-			src: "/favicon/鳗鱼192.png",
+			// 图标文件路径（180px，iOS 主屏图标）
+			src: "/favicon/花园鳗180.png",
 			// 可选，图标大小
-			sizes: "192x185",
+			sizes: "180x180",
 		},
 		{
-			// 图标文件路径（浏览器标签页）
-			src: "/favicon/鳗鱼-32.png",
+			// 图标文件路径（192px，高分辨率）
+			src: "/favicon/花园鳗192.png",
 			// 可选，图标大小
-			sizes: "48x46",
+			sizes: "192x192",
+		},
+		{
+			// 图标文件路径（128px）
+			src: "/favicon/花园鳗128.png",
+			// 可选，图标大小
+			sizes: "128x128",
+		},
+		{
+			// 图标文件路径（32px，浏览器标签页）
+			src: "/favicon/花园鳗32.png",
+			// 可选，图标大小
+			sizes: "32x32",
 		},
 	],
 
