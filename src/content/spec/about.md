@@ -1,27 +1,24 @@
 # 关于我 / About Me
 
-你好！我是 **夏叶** ，一个在数字世界中默默无闻的一片叶子。
+你好，我是 **负者** ，我是一个搞音乐、做汉化、看动画、玩游戏的漫画编辑。
 
-## 🛠️ 关于本站
+既然点进我的博客，姑且认为你认识我好了，毕竟谁会闲着没事干在浏览器里输入fuzhe.cc这种意义不明的网址呢
 
-这个网站使用 **Astro** 框架构建，采用了 [Firefly](https://github.com/CuteLeaf/Firefly) 模板，Firefly 是基于 [Fuwari](https://github.com/saicaca/fuwari) 的二次开发。
+不论你认识的是原赛马娘二创汉化组组员的我、还是在B站发布Synthesizer V翻调视频的我、还是直播玩游戏看动画的我，甚至是作为新人国创漫画编辑的我，我都认为被你认识是一件很幸运、很值得感激的事。谢谢你。
 
-**Firefly** 是一款基于 Astro 框架和 Fuwari 模板开发的清新美观且现代化个人博客主题模板，专为技术爱好者和内容创作者设计。该主题融合了现代 Web 技术栈，提供了丰富的功能模块和高度可定制的界面，让您能够轻松打造出专业且美观的个人博客网站。
+搭建这个博客，目的是为了为我短短的一生留下存档，我不期待改变谁对我的认知，也不希望在谁的心里留下更深的印象，我想要的只是自娱自乐——这种情况下可能自我满足更准确一些吧。
 
+要说为什么是自我满足，是因为我认为每个人都需要一个地方安置无限增殖的自我。
 
-**🖥️在线预览： [Firefly - Demo site](https://firefly.cuteleaf.cn/)**
+我们每天都在向着不同的方向成长，就像一株植物一样，不断从外界吸收新的东西变得更大，但很多时候我们有想要成为的样子，所以不得不时常把不需要的枝叶剪掉。
 
-**📝Firefly使用文档： [https://docs-firefly.cuteleaf.cn](https://docs-firefly.cuteleaf.cn/)**
+我希望这里可以成为我放置折枝碎叶的地方。
 
-**⭐Firefly开源地址：[https://github.com/CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly)** 
+对了，虽然我不觉得真的有人会看我的博客，但如果可以的话，希望不要对我写的东西共情然后感到羞耻，因为我绝对比你更羞耻。
 
-**⭐Fuwari开源地址：[https://github.com/saicaca/fuwari](https://github.com/saicaca/fuwari)**
-
-::github{repo="CuteLeaf/Firefly"}
-
-::github{repo="saicaca/fuwari"}
+最后，这个博客是我根据网上的教程一步步部署的，感兴趣可以点击https://www.bilibili.com/video/BV1hX9XBKEhm 观看同款教程，有关软件和编程的知识我一点都不懂，多亏了大佬们详细的教程我才能搭建起这个博客
 
 ---
 
-*感谢你的来访！希望在这里能找到对你有用的内容！*
+*感谢你的来访*
 
